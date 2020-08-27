@@ -1,6 +1,4 @@
-Welcome to the FAST wiki!
-
-You can find tips/tricks and solutions to some common issues that you may come across when using FAST
+Here you can find tips/tricks and solutions to some common issues that you may come across when using FAST
 
 <B> Receiving the error - Tool cannot be opened <B>
 Please perform the following steps:
