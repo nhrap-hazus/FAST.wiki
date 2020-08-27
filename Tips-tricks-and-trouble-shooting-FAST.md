@@ -1,6 +1,7 @@
 Here you can find tips/tricks and solutions to some common issues that you may come across when using FAST
 
 <B> Receiving the error - Tool cannot be opened <B>
+
 Please perform the following steps:
 1. Close the error window and/or the FAST Pre-processing Tool (if open)
 2. Open the command prompt window by typing "cmd" after clicking the Windows Start button.
